@@ -15,7 +15,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/103kaz/claude-code-guard.git",
-        "sha": "d19b44e84fe64bf395eeb09d66ff09cc6b76eaf6"
+        "sha": "3e900d1f7f01c7b00e9fdaee3fc1b1183e5f6389"
       },
       "description": "Harness for Claude Code: guard hooks and a verify loop."
     },
@@ -24,7 +24,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/103kaz/claude-code-loops.git",
-        "sha": "7a0bc93fe47e0df52ed38f8f54d8f546b1dd4f24"
+        "sha": "24904ebfbefa93fdfb8c9c6a1d013b70600a4c4a"
       },
       "description": "Review loop and docs check for Claude Code."
     }
